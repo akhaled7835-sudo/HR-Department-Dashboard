@@ -2,7 +2,7 @@
 
 An interactive **Excel / Power BI** dashboard built to analyze **employee distribution, department headcount, and salary budgets** across multiple branches, helping HR teams and management make faster, data-driven workforce decisions.
 
-![HR Department Dashboard](HR Dashboard.png)
+![HR Dashboard](HR Dashboard.png)
 
 ## 🎯 Business Problem
 With employees distributed across **3 branches** (Alexandria, Cairo, and Tanta) and **4 core departments** (Sales, HR, Marketing, and Finance), significant variations in average salaries (**11,470 EGP** to **14,727 EGP**) and headcount distribution (**46%**, **36%**, and **18%**) made it difficult for HR and leadership to monitor actual payroll costs per branch and role without manually sorting through spreadsheets.
